@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7f2763189d385e244ae80432339b15c9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - attackParticles: {fileID: 5826632143261002119, guid: 299440bd8317d244998eef99e6e13d8d,
+      type: 3}
+  - spawnPool: {instanceID: 0}
+  - enemyData: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
